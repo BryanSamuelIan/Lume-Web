@@ -274,7 +274,7 @@ export default function PrivacyEn() {
           Children&apos;s Privacy
         </h2>
         <p>
-          Lume is intended for users aged <strong>13 and above</strong>.
+          Lume is intended for users aged <strong>18 and above</strong>.
         </p>
         <p>
           Lume does not knowingly require or collect personal information from

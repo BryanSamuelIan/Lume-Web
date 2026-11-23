@@ -283,7 +283,7 @@ export default function PrivacyId() {
         </h2>
         <p>
           Lume ditujukan untuk pengguna berusia{" "}
-          <strong>13 tahun ke atas</strong>.
+          <strong>18 tahun ke atas</strong>.
         </p>
         <p>
           Lume tidak secara sengaja meminta atau mengumpulkan informasi pribadi
