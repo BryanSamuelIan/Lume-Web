@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="lumeBg" x1="128" y1="0" x2="128" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF8F5" />
+      <stop offset="100%" stop-color="#E4E1DA" />
+    </linearGradient>
+    <linearGradient id="lumeStroke" x1="128" y1="40" x2="128" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6A6460" />
+      <stop offset="100%" stop-color="#2C1E18" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="58" fill="url(#lumeBg)" />
+  <rect x="2" y="2" width="252" height="252" rx="56" stroke="#2C1E18" stroke-opacity="0.08" stroke-width="4" />
+  <!-- 4-point Lume Star (from AppIcon Asset 4/11) -->
+  <path d="M128 36C134.8 68.5 142.5 79.4 176 92.8C142.5 106.2 134.8 117.1 128 149.6C121.2 117.1 113.5 106.2 80 92.8C113.5 79.4 121.2 68.5 128 36Z" fill="url(#lumeStroke)" />
+  <!-- Hanger chevron & bar (from AppIcon Asset 9/10) -->
+  <path d="M44 176L128 147L212 176" stroke="url(#lumeStroke)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="56" y1="198" x2="200" y2="198" stroke="url(#lumeStroke)" stroke-width="8" stroke-linecap="round" stroke-opacity="0.7" />
+</svg>
