@@ -1,6 +1,6 @@
-# Lume Web — Personal AI Wardrobe & Occasion Stylist
+# Lume Style Web — Personal AI Wardrobe & Occasion Stylist
 
-Official companion web application for **Lume**, built with **Node.js & Next.js**.
+Official companion web application for **Lume Style**, built with **Node.js & Next.js**.
 
 ## Pages & Features
 - **Home (`/`)**: Hero showcase with Lume's luxury editorial theme (`#FAF8F5` warm cream & `#2C1E18` espresso), interactive 5-Look Studio Stage switcher with 3-Fits scores (Body Shape Fit, 12-Season Color Harmony, Torso Balance THR) and Google Lens visual shopping links, 4-step biometric & AI workflow, core features grid, and interactive Contact section.

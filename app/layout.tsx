@@ -9,9 +9,9 @@ import SiteNav from "@/components/site-nav";
 import ScrollEffects from "@/components/scroll-effects";
 
 export const metadata: Metadata = {
-  title: "Lume — Styled to Make You Shine",
+  title: "Lume Style — Styled to Make You Shine",
   description:
-    "Lume analyzes your skin tone, body proportions, and desired mood to recommend outfits tailored to you. Build your digital wardrobe and effortlessly find the right look for any occasion.",
+    "Lume Style analyzes your skin tone, body proportions, and desired mood to recommend outfits tailored to you. Build your digital wardrobe and effortlessly find the right look for any occasion.",
 };
 
 export const viewport: Viewport = {
@@ -56,12 +56,12 @@ export default async function RootLayout({
                 <Link href="/" className="footer-brand-link">
                   <img
                     src="/assets/icons/app icon-iOS-Default-1024@1x.png"
-                    alt="Lume"
+                    alt="Lume Style"
                     width={42}
                     height={42}
                     className="footer-logo"
                   />
-                  <span className="footer-brand-title">Lume</span>
+                  <span className="footer-brand-title">Lume Style</span>
                 </Link>
                 <p className="footer-tagline">{t.footer.tagline}</p>
               </div>
@@ -98,7 +98,7 @@ export default async function RootLayout({
 
               <img
                 src="/assets/icons/app icon-iOS-Default-1024@1x.png"
-                alt="Lume"
+                alt="Lume Style"
                 width={28}
                 height={28}
                 className="footer-sq-logo"

@@ -40,15 +40,15 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   return locale === "id"
     ? {
-      title: "Kebijakan Privasi — Lume",
-      description:
-        "Baca kebijakan privasi Lume untuk memahami cara kami mengumpulkan, menggunakan, dan melindungi informasi Anda.",
-    }
+        title: "Kebijakan Privasi — Lume Style",
+        description:
+          "Baca kebijakan privasi Lume Style untuk memahami cara kami mengumpulkan, menggunakan, dan melindungi informasi Anda.",
+      }
     : {
-      title: "Privacy Policy — Lume",
-      description:
-        "Read Lume's privacy policy to understand how we collect, use, and protect your information.",
-    };
+        title: "Privacy Policy — Lume Style",
+        description:
+          "Read Lume Style's privacy policy to understand how we collect, use, and protect your information.",
+      };
 }
 
 export default async function PrivacyPage() {
@@ -67,7 +67,7 @@ export default async function PrivacyPage() {
               <h1 id="privacy-page-title">
                 Kebijakan Privasi
                 <br />
-                <span className="accent">Lume</span>
+                <span className="accent">Lume Style</span>
               </h1>
               <p>
                 Cara kami mengumpulkan, menggunakan, dan melindungi informasi
@@ -77,7 +77,7 @@ export default async function PrivacyPage() {
           ) : (
             <>
               <h1 id="privacy-page-title">
-                Lume
+                Lume Style
                 <br />
                 <span className="accent">Privacy Policy</span>
               </h1>

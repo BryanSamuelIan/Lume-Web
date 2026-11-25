@@ -81,16 +81,16 @@ export default function SiteNav({
         aria-label="Main navigation"
       >
         <div className="container navbar-inner">
-          <Link href="/" className="navbar-logo" aria-label="Lume Home">
+          <Link href="/" className="navbar-logo" aria-label="Lume Style Home">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/assets/icons/app icon-iOS-Default-1024@1x.png"
-              alt="Lume"
+              alt="Lume Style"
               width={40}
               height={40}
               className="navbar-logo-icon"
             />
-            <span className="navbar-brand-name">Lume</span>
+            <span className="navbar-brand-name">Lume Style</span>
           </Link>
 
           <ul className="navbar-nav navbar-nav-wrap" role="list">
@@ -158,12 +158,12 @@ export default function SiteNav({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/assets/icons/app icon-iOS-Default-1024@1x.png"
-              alt="Lume"
+              alt="Lume Style"
               width={38}
               height={38}
               className="navbar-logo-icon"
             />
-            <span className="navbar-brand-name">Lume</span>
+            <span className="navbar-brand-name">Lume Style</span>
           </div>
 
           <button

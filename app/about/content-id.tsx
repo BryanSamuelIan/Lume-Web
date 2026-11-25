@@ -2,102 +2,105 @@ export default function AboutId() {
   return (
     <>
       <p className="about-intro">
-        <strong>Lume</strong> menganalisis warna kulit, proporsi tubuh, dan
-        kesan yang ingin Anda tampilkan untuk merekomendasikan outfit yang
-        dirancang khusus bagi Anda. Bangun lemari pakaian digital Anda dan
-        temukan tampilan yang tepat untuk setiap acara dengan mudah.
+        <strong>Lume Style</strong> menganalisis <em>skin tone</em>, proporsi
+        tubuh, dan <em>mood</em> yang kamu inginkan untuk merekomendasikan{" "}
+        <em>outfit</em> yang paling pas buat kamu. Bangun{" "}
+        <em>digital wardrobe</em>-mu dan temukan <em>look</em> yang tepat untuk
+        setiap <em>occasion</em> dengan mudah.
       </p>
       <p className="about-intro" style={{ marginTop: -24 }}>
-        Dengan begitu banyak pilihan gaya, warna, dan tren pakaian yang ada,
-        menentukan apa yang harus dikenakan untuk sebuah acara terkadang bisa
-        terasa membingungkan. Lume hadir sebagai solusi all-in-one yang
-        menggabungkan analisis warna pribadi, panduan bentuk tubuh, dan kurasi
-        pakaian acara ke dalam satu aplikasi.
+        Dengan banyaknya pilihan gaya, warna, dan tren fashion saat ini,
+        menentukan <em>outfit</em> untuk sebuah acara sering kali terasa
+        membingungkan. Lume Style hadir sebagai solusi <em>all-in-one</em> yang
+        menggabungkan <em>personal color analysis</em>, panduan{" "}
+        <em>body proportions</em>, dan kurasi <em>outfit</em> acara ke dalam
+        satu aplikasi.
       </p>
       <p className="about-intro about-intro-divider">
-        Tujuan kami adalah membuat proses memilih pakaian menjadi{" "}
-        <strong>lebih personal, praktis, dan menyenangkan</strong>.
+        Tujuan kami adalah membuat pengalaman memilih pakaian jadi{" "}
+        <strong>lebih personal, praktis, dan effortless</strong>.
       </p>
 
       <div className="about-block animate-on-scroll">
-        <h2>Aplikasi All-in-One untuk Penataan Gaya Pribadi</h2>
+        <h2>Aplikasi All-in-One untuk Personal Styling</h2>
         <p>
-          Lume menggabungkan berbagai aspek penataan gaya pribadi dalam satu
-          aplikasi yang praktis. Pengguna dapat menemukan musim warna pribadi
-          mereka, memahami bentuk tubuh dan proporsi torso alami, merencanakan
-          pakaian untuk acara mendatang, serta menjelajahi kurasi tampilan yang
-          divisualisasikan pada avatar mereka.
+          Lume Style menyatukan berbagai kebutuhan <em>personal styling</em>{" "}
+          dalam satu aplikasi yang praktis. Kamu bisa menemukan{" "}
+          <em>personal color season</em>-mu, memahami <em>body shape</em> dan
+          proporsi torso alami, merencanakan <em>outfit</em> untuk acara
+          mendatang, serta melihat hasil kurasi <em>look</em> yang
+          divisualisasikan langsung pada avatarmu.
         </p>
         <p>
-          Mulai dari acara santai dan perayaan ulang tahun hingga makan malam
-          formal dan momen spesial lainnya, Lume membantu pengguna menemukan
-          pilihan pakaian yang sesuai dengan suasana acara dan karakter mereka.
+          Mulai dari acara santai dan ulang tahun hingga <em>formal dinner</em>{" "}
+          dan momen spesial lainnya, Lume Style membantumu menemukan{" "}
+          <em>outfit</em> yang sesuai dengan suasana acara dan karakter
+          personalmu.
         </p>
         <p>
-          Daripada hanya menampilkan tren mode yang umum, Lume membantu pengguna
-          memahami <strong>mengapa</strong> sebuah tampilan cocok untuk
-          mereka—baik dari sisi harmoni warna dengan kulit maupun bagaimana
-          potongan pakaian menyeimbangkan siluet tubuh mereka.
+          Bukan sekadar menampilkan tren fashion yang umum, Lume Style
+          membantumu memahami <strong>kenapa</strong> sebuah <em>look</em> cocok
+          buat kamu—baik dari sisi kecocokan palet warna dengan{" "}
+          <em>undertone</em> kulit maupun bagaimana potongan pakaian
+          menyeimbangkan siluet tubuhmu.
         </p>
         <p>
-          Kami percaya bahwa gaya berpakaian bukan sekadar mengikuti tren. Yang
-          lebih penting adalah mengenakan{" "}
-          <strong>apa yang paling sesuai untuk Anda</strong>.
+          Kami percaya bahwa <em>personal style</em> bukan sekadar mengikuti
+          tren, melainkan mengenakan{" "}
+          <strong>apa yang paling pas untuk dirimu</strong>.
         </p>
       </div>
 
       <div className="about-block animate-on-scroll">
-        <h2>Dibangun untuk Membantu Keputusan Berpakaian</h2>
+        <h2>Dibangun untuk Membantu Keputusan Styling Sehari-hari</h2>
         <p>
-          Setiap orang memiliki karakteristik, proporsi tubuh, dan preferensi
-          yang berbeda ketika memilih pakaian.
+          Setiap orang punya fitur wajah, proporsi tubuh, dan preferensi yang
+          unik saat memilih pakaian.
         </p>
         <p>
-          Baik ketika Anda ingin tampil tenang (<em>calm</em>), kompeten (
-          <em>competent</em>), anggun (<em>elegant</em>), maupun percaya diri (
-          <em>confident</em>), atau memiliki dresscode dan foto referensi
-          tertentu, Lume menyediakan panduan yang Anda butuhkan untuk memilih
-          dengan lebih yakin.
+          Baik saat kamu ingin tampil <em>calm, competent, elegant,</em> maupun{" "}
+          <em>confident</em>, atau punya <em>dresscode</em> dan foto referensi
+          tertentu, Lume Style memberikan panduan yang kamu butuhkan agar bisa
+          tampil lebih percaya diri.
         </p>
         <p>
-          Aplikasi ini dirancang berdasarkan cara orang mempersiapkan pakaian
-          untuk sebuah acara: <strong>Kenali, kurasi, dan wujudkan.</strong>
+          Aplikasi ini dirancang mengikuti cara kita menyiapkan <em>outfit</em>{" "}
+          untuk sebuah acara: <strong>Discover, curate, and shop.</strong>
         </p>
         <p>
-          Setelah menemukan tampilan yang Anda sukai, Anda dapat menyimpannya ke
-          dalam Library pribadi atau mencari potongan pakaian serupa secara
-          online melalui fitur pencarian visual.
+          Setelah menemukan <em>look</em> yang kamu suka, kamu bisa
+          menyimpannya ke dalam <em>Library</em> pribadi atau langsung mencari
+          item pakaian serupa secara online lewat fitur <em>visual search</em>.
         </p>
       </div>
 
       <div className="about-block animate-on-scroll">
         <h2>Visi Kami</h2>
         <p>
-          Kami membayangkan masa depan di mana penataan gaya pribadi menjadi{" "}
-          <strong>lebih sederhana, cerdas, dan personal</strong>.
+          Kami membayangkan pengalaman <em>personal styling</em> yang{" "}
+          <strong>simpel, cerdas, dan personal untuk setiap orang</strong>.
         </p>
         <p>
-          Melalui desain yang matang dan rekomendasi yang relevan, Lume ingin
-          menjadi teman andalan sehari-hari yang membantu setiap orang tampil
-          percaya diri di setiap kesempatan.
+          Lewat desain yang intuitif dan rekomendasi yang relevan, Lume Style
+          hadir sebagai teman <em>digital wardrobe</em> sehari-hari yang
+          membantumu tampil percaya diri di setiap momen.
         </p>
 
         <div className="vision-card">
-          <p>&quot;Lume. Ditata untuk membuat Anda bersinar.&quot;</p>
-          <span className="vision-attr">— Lume Developers</span>
+          <p>&quot;Lume Style. Styled to make you shine.&quot;</p>
+          <span className="vision-attr">— Lume Style Developers</span>
         </div>
       </div>
 
       <div className="about-block animate-on-scroll">
-        <h2>Para Pengembang</h2>
+        <h2>Tim Pengembang</h2>
         <p>
-          Lume dikembangkan oleh tim pengembang yang memiliki ketertarikan dalam
-          menciptakan teknologi yang dapat menyelesaikan permasalahan
-          sehari-hari.
+          Lume Style dikembangkan oleh tim developer yang antusias menciptakan
+          teknologi yang membantu mempermudah kebutuhan sehari-hari.
         </p>
         <p>
           Kami percaya bahwa teknologi yang baik tidak hanya harus inovatif,
-          tetapi juga harus{" "}
+          tetapi juga{" "}
           <strong>
             berguna, mudah diakses, dan memberikan manfaat nyata bagi
             penggunanya
@@ -105,14 +108,14 @@ export default function AboutId() {
           .
         </p>
         <p>
-          Lume merupakan upaya kami untuk memudahkan penataan gaya pribadi
-          dengan menggabungkan analisis warna, panduan proporsi tubuh,
-          perencanaan acara, dan pencarian belanja visual dalam satu aplikasi
-          all-in-one.
+          Lume Style adalah upaya kami untuk membuat <em>personal styling</em>{" "}
+          jadi lebih mudah dengan menyatukan <em>color analysis</em>, panduan{" "}
+          <em>body proportions</em>, perencanaan <em>occasion outfit</em>, dan{" "}
+          <em>visual shopping</em> dalam satu aplikasi <em>all-in-one</em>.
         </p>
 
         <div className="contact-card">
-          <h3>Lume Developers</h3>
+          <h3>Lume Style Developers</h3>
           <p>
             Email:{" "}
             <a href="mailto:bryansamuelangka@gmail.com">

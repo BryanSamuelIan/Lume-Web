@@ -15,16 +15,16 @@ const en = {
     title_1: "Styled to",
     title_accent: "Make You Shine",
     subtitle:
-      "Lume analyzes your skin tone, body proportions, and desired mood to recommend outfits tailored to you. Build your digital wardrobe and effortlessly find the right look for any occasion.",
+      "Lume Style analyzes your skin tone, body proportions, and desired mood to recommend outfits tailored to you. Build your digital wardrobe and effortlessly find the right look for any occasion.",
     cta_primary: "Join on TestFlight",
-    cta_secondary: "About Lume",
+    cta_secondary: "About Lume Style",
   },
 
   showcase: {
-    label: "See Lume in Action",
+    label: "See Lume Style in Action",
     title: "Your Personal Stylist,",
     title_accent: "In Your Pocket",
-    desc: "A closer look at how Lume helps you discover your best colors, understand your body shape, and get styled for any occasion.",
+    desc: "A closer look at how Lume Style helps you discover your best colors, understand your body shape, and get styled for any occasion.",
     screens: [
       {
         id: "curated-looks",
@@ -49,7 +49,7 @@ const en = {
         kicker: "Personal Color Analysis",
         image: "/assets/screenshots/Discover colors that make you glow.jpg",
         summary:
-          "Find out which colors naturally complement your skin tone and features. Lume builds your personal color season profile along with a custom color wheel and your most flattering color palette.",
+          "Find out which colors naturally complement your skin tone and features. Lume Style builds your personal color season profile along with a custom color wheel and your most flattering color palette.",
         bullets: [
           "Identifies your personal color season from 12 seasonal palettes",
           "Explains your undertone and contrast in clear, simple language",
@@ -64,7 +64,7 @@ const en = {
         kicker: "Body Shape & Proportion Profile",
         image: "/assets/screenshots/Dress for your unique shape.jpg",
         summary:
-          "Understand your natural proportions with guided front and side body analysis. Lume maps your bust, waist, hip, and torso balance to recommend cuts and silhouettes that flatter your frame.",
+          "Understand your natural proportions with guided front and side body analysis. Lume Style maps your bust, waist, hip, and torso balance to recommend cuts and silhouettes that flatter your frame.",
         bullets: [
           "Visual skeleton and proportion lines for bust, waist, and hips",
           "Clear body shape and torso proportion classification",
@@ -94,7 +94,7 @@ const en = {
         kicker: "Why Every Piece Works for You",
         image: "/assets/screenshots/Master the styling rules behind every look.jpg",
         summary:
-          "Lume doesn't just show you an outfit—it explains why each piece suits your body type, color season, and torso balance so you can dress with confidence every day.",
+          "Lume Style doesn't just show you an outfit—it explains why each piece suits your body type, color season, and torso balance so you can dress with confidence every day.",
         bullets: [
           "Detailed breakdown across Body Type, Color Analysis, and Torso",
           "Item-by-item explanation for every top, bottom, dress, or outer layer",
@@ -138,7 +138,7 @@ const en = {
     label: "What We Offer",
     title: "Everything You Need to",
     title_accent: "Find Your Signature Style",
-    desc: "From personal color analysis to occasion outfit planning, Lume brings all the tools you need into one thoughtfully designed app.",
+    desc: "From personal color analysis to occasion outfit planning, Lume Style brings all the tools you need into one thoughtfully designed app.",
     cards: [
       {
         icon: "🎨",
@@ -177,7 +177,7 @@ const en = {
     label: "Try the Beta",
     title: "Ready to Discover",
     title_accent: "Your Best Style?",
-    desc: "Start finding colors and outfits that truly fit you. Join the Lume iOS beta today on Apple TestFlight.",
+    desc: "Start finding colors and outfits that truly fit you. Join the Lume Style iOS beta today on Apple TestFlight.",
     btn: "Join on Apple TestFlight",
     tagline: "Free iOS Public Beta via TestFlight",
   },
@@ -187,7 +187,7 @@ const en = {
     pages_title: "Pages",
     contact_title: "Contact",
     contact_email: "bryansamuelangka@gmail.com",
-    copyright: "© 2026 Lume Developers. All rights reserved.",
+    copyright: "© 2026 Lume Style Developers. All rights reserved.",
   },
 };
 
@@ -203,16 +203,16 @@ const id: typeof en = {
     title_1: "Styled to",
     title_accent: "Make You Shine",
     subtitle:
-      "Lume menganalisis skin tone, proporsi tubuh, dan mood yang kamu inginkan untuk merekomendasikan outfit yang paling pas buat kamu. Bangun digital wardrobe-mu dan temukan look yang tepat untuk setiap occasion dengan mudah.",
+      "Lume Style menganalisis skin tone, proporsi tubuh, dan mood yang kamu inginkan untuk merekomendasikan outfit yang paling pas buat kamu. Bangun digital wardrobe-mu dan temukan look yang tepat untuk setiap occasion dengan mudah.",
     cta_primary: "Coba di TestFlight",
-    cta_secondary: "Tentang Lume",
+    cta_secondary: "Tentang Lume Style",
   },
 
   showcase: {
-    label: "Lihat Lume Beraksi",
+    label: "Lihat Lume Style Beraksi",
     title: "Personal Stylist-mu,",
     title_accent: "Langsung di Genggaman",
-    desc: "Lihat bagaimana Lume membantumu menemukan warna terbaik, memahami body shape, dan mendapatkan rekomendasi outfit untuk berbagai occasion.",
+    desc: "Lihat bagaimana Lume Style membantumu menemukan warna terbaik, memahami body shape, dan mendapatkan rekomendasi outfit untuk berbagai occasion.",
     screens: [
       {
         id: "curated-looks",
@@ -237,7 +237,7 @@ const id: typeof en = {
         kicker: "Personal Color Analysis",
         image: "/assets/screenshots/Discover colors that make you glow.jpg",
         summary:
-          "Cari tahu warna apa saja yang bikin kulit dan wajahmu tampak lebih cerah. Lume menentukan profil color season-mu lengkap dengan color wheel dan palet warna yang paling cocok.",
+          "Cari tahu warna apa saja yang bikin kulit dan wajahmu tampak lebih cerah. Lume Style menentukan profil color season-mu lengkap dengan color wheel dan palet warna yang paling cocok.",
         bullets: [
           "Menentukan personal color season dari 12 pilihan palet musim",
           "Penjelasan undertone dan kontras wajah yang simpel dan mudah dipahami",
@@ -252,7 +252,7 @@ const id: typeof en = {
         kicker: "Profil Body Shape & Proporsi",
         image: "/assets/screenshots/Dress for your unique shape.jpg",
         summary:
-          "Kenali proporsi tubuhmu lewat analisis tampak depan dan samping yang praktis. Lume memetakan proporsi bust, waist, hips, dan torso untuk merekomendasikan potongan pakaian yang pas di badan.",
+          "Kenali proporsi tubuhmu lewat analisis tampak depan dan samping yang praktis. Lume Style memetakan proporsi bust, waist, hips, dan torso untuk merekomendasikan potongan pakaian yang pas di badan.",
         bullets: [
           "Visualisasi garis proporsi untuk bust, waist, dan hips",
           "Klasifikasi body shape dan keseimbangan torso yang jelas",
@@ -282,7 +282,7 @@ const id: typeof en = {
         kicker: "Kenapa Outfit Ini Cocok Buat Kamu",
         image: "/assets/screenshots/Master the styling rules behind every look.jpg",
         summary:
-          "Lume bukan cuma memberikan rekomendasi gambar outfit—tapi juga menjelaskan kenapa setiap item cocok dengan body type, color season, dan proporsi torso-mu.",
+          "Lume Style bukan cuma memberikan rekomendasi gambar outfit—tapi juga menjelaskan kenapa setiap item cocok dengan body type, color season, dan proporsi torso-mu.",
         bullets: [
           "Penjelasan lengkap berdasarkan Body Type, Color Analysis, dan Torso",
           "Alasan pemilihan untuk setiap top, bottom, dress, maupun outer",
@@ -326,7 +326,7 @@ const id: typeof en = {
     label: "Yang Kami Tawarkan",
     title: "Semua yang Kamu Butuhkan untuk",
     title_accent: "Menemukan Signature Style-mu",
-    desc: "Mulai dari personal color analysis hingga perencanaan outfit untuk setiap occasion, Lume menghadirkan semuanya dalam satu aplikasi.",
+    desc: "Mulai dari personal color analysis hingga perencanaan outfit untuk setiap occasion, Lume Style menghadirkan semuanya dalam satu aplikasi.",
     cards: [
       {
         icon: "🎨",
@@ -365,7 +365,7 @@ const id: typeof en = {
     label: "Coba Versi Beta",
     title: "Siap Menemukan",
     title_accent: "Best Style-mu?",
-    desc: "Mulai temukan warna dan outfit yang benar-benar cocok buat kamu. Ikuti beta iOS Lume sekarang lewat Apple TestFlight.",
+    desc: "Mulai temukan warna dan outfit yang benar-benar cocok buat kamu. Ikuti beta iOS Lume Style sekarang lewat Apple TestFlight.",
     btn: "Gabung di Apple TestFlight",
     tagline: "Public Beta iOS Gratis via TestFlight",
   },
@@ -375,7 +375,7 @@ const id: typeof en = {
     pages_title: "Halaman",
     contact_title: "Kontak",
     contact_email: "bryansamuelangka@gmail.com",
-    copyright: "© 2026 Lume Developers. All rights reserved.",
+    copyright: "© 2026 Lume Style Developers. All rights reserved.",
   },
 };
 

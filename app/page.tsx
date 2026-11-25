@@ -5,9 +5,9 @@ import { getMessages } from "@/lib/locale";
 import LookShowcase from "@/components/look-showcase";
 
 export const metadata: Metadata = {
-  title: "Lume — Styled to Make You Shine",
+  title: "Lume Style — Styled to Make You Shine",
   description:
-    "Lume analyzes your skin tone, body proportions, and desired mood to recommend outfits tailored to you. Build your digital wardrobe and effortlessly find the right look for any occasion.",
+    "Lume Style analyzes your skin tone, body proportions, and desired mood to recommend outfits tailored to you. Build your digital wardrobe and effortlessly find the right look for any occasion.",
 };
 
 export default async function HomePage() {
