@@ -11,12 +11,12 @@ const en = {
   },
 
   hero: {
-    badge: "Available Now on Apple TestFlight",
+    badge: "Available Now on the App Store",
     title_1: "Styled to",
     title_accent: "Make You Shine",
     subtitle:
       "Lume Style analyzes your skin tone, body proportions, and desired mood to recommend outfits tailored to you. Build your digital wardrobe and effortlessly find the right look for any occasion.",
-    cta_primary: "Join on TestFlight",
+    cta_primary: "Download on the App Store",
     cta_secondary: "About Lume Style",
   },
 
@@ -174,12 +174,12 @@ const en = {
   },
 
   cta: {
-    label: "Try the Beta",
+    label: "Get the App",
     title: "Ready to Discover",
     title_accent: "Your Best Style?",
-    desc: "Start finding colors and outfits that truly fit you. Join the Lume Style iOS beta today on Apple TestFlight.",
-    btn: "Join on Apple TestFlight",
-    tagline: "Free iOS Public Beta via TestFlight",
+    desc: "Start finding colors and outfits that truly fit you. Lume Style is available on the App Store.",
+    btn: "Download on the App Store",
+    tagline: "Free to download",
   },
 
   footer: {
@@ -199,12 +199,12 @@ const id: typeof en = {
   },
 
   hero: {
-    badge: "Tersedia di Apple TestFlight",
+    badge: "Tersedia di App Store",
     title_1: "Styled to",
     title_accent: "Make You Shine",
     subtitle:
       "Lume Style menganalisis skin tone, proporsi tubuh, dan mood yang kamu inginkan untuk merekomendasikan outfit yang paling pas buat kamu. Bangun digital wardrobe-mu dan temukan look yang tepat untuk setiap occasion dengan mudah.",
-    cta_primary: "Coba di TestFlight",
+    cta_primary: "Download on the App Store",
     cta_secondary: "Tentang Lume Style",
   },
 
@@ -362,12 +362,12 @@ const id: typeof en = {
   },
 
   cta: {
-    label: "Coba Versi Beta",
+    label: "Unduh Aplikasi",
     title: "Siap Menemukan",
     title_accent: "Best Style-mu?",
-    desc: "Mulai temukan warna dan outfit yang benar-benar cocok buat kamu. Ikuti beta iOS Lume Style sekarang lewat Apple TestFlight.",
-    btn: "Gabung di Apple TestFlight",
-    tagline: "Public Beta iOS Gratis via TestFlight",
+    desc: "Mulai temukan warna dan outfit yang benar-benar cocok buat kamu. Lume Style tersedia di App Store.",
+    btn: "Download on the App Store",
+    tagline: "Gratis diunduh",
   },
 
   footer: {
